@@ -1,0 +1,6 @@
+{
+  "name": "2014 RDX Companion Studio",
+  "description": "Live 2014 Acura RDX cockpit dashboard simulator and complete native Android Studio project builder for HandsFreeLink auto-launch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
